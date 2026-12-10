@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+sentence-transformers
+chromadb
+rank-bm25
+langchain
+langchain-ollama
+sqlalchemy
+python-dotenv
+requests

@@ -1,0 +1,143 @@
+
+[
+  {
+    "text": "I'm getting ModuleNotFoundError when importing pandas in Python 3.10.",
+    "entities": {
+      "languages": ["Python"],
+      "versions": [{"software": "Python", "version": "3.10"}],
+      "technologies": {
+        "libraries": ["pandas"],
+        "tools": [],
+        "frameworks": [],
+        "databases": []
+      },
+      "errors": ["ModuleNotFoundError"]
+    }
+  },
+  {
+    "text": "My Django 5.0 application uses PostgreSQL and NumPy.",
+    "entities": {
+      "languages": [],
+      "versions": [{"software": "Django", "version": "5.0"}],
+      "technologies": {
+        "libraries": ["numpy"],
+        "tools": [],
+        "frameworks": ["django"],
+        "databases": ["postgresql"]
+      },
+      "errors": []
+    }
+  },
+  {
+    "text": "I'm getting TypeError while running my Python script with TensorFlow 2.15.",
+    "entities": {
+      "languages": ["Python"],
+      "versions": [{"software": "TensorFlow", "version": "2.15"}],
+      "technologies": {
+        "libraries": ["tensorflow"],
+        "tools": [],
+        "frameworks": [],
+        "databases": []
+      },
+      "errors": ["TypeError"]
+    }
+  },
+  {
+    "text": "My Flask application cannot connect to MySQL. I use Python and pip.",
+    "entities": {
+      "languages": ["Python"],
+      "versions": [],
+      "technologies": {
+        "libraries": [],
+        "tools": ["pip"],
+        "frameworks": ["flask"],
+        "databases": ["mysql"]
+      },
+      "errors": []
+    }
+  },
+  {
+    "text": "JavaScript and React are used in my frontend project.",
+    "entities": {
+      "languages": ["JavaScript"],
+      "versions": [],
+      "technologies": {
+        "libraries": [],
+        "tools": [],
+        "frameworks": ["react"],
+        "databases": []
+      },
+      "errors": []
+    }
+  },
+  {
+    "text": "I use Java 17 and Spring Boot for backend development.",
+    "entities": {
+      "languages": ["Java"],
+      "versions": [{"software": "Java", "version": "17"}],
+      "technologies": {
+        "libraries": [],
+        "tools": [],
+        "frameworks": [],
+        "databases": []
+      },
+      "errors": []
+    }
+  },
+  {
+    "text": "My Python project uses NumPy and Matplotlib. I encountered ImportError.",
+    "entities": {
+      "languages": ["Python"],
+      "versions": [],
+      "technologies": {
+        "libraries": ["numpy", "matplotlib"],
+        "tools": [],
+        "frameworks": [],
+        "databases": []
+      },
+      "errors": ["ImportError"]
+    }
+  },
+  {
+    "text": "I'm using VS Code, Jupyter and Conda for my Python development.",
+    "entities": {
+      "languages": ["Python"],
+      "versions": [],
+      "technologies": {
+        "libraries": [],
+        "tools": ["vs code", "jupyter", "conda"],
+        "frameworks": [],
+        "databases": []
+      },
+      "errors": []
+    }
+  },
+  {
+    "text": "My application uses FastAPI, MongoDB and Python 3.12. I get ValueError.",
+    "entities": {
+      "languages": ["Python"],
+      "versions": [{"software": "Python", "version": "3.12"}],
+      "technologies": {
+        "libraries": [],
+        "tools": [],
+        "frameworks": ["fastapi"],
+        "databases": ["mongodb"]
+      },
+      "errors": ["ValueError"]
+    }
+  },
+  {
+    "text": "I encountered a problem while executing my application.",
+    "entities": {
+      "languages": [],
+      "versions": [],
+      "technologies": {
+        "libraries": [],
+        "tools": [],
+        "frameworks": [],
+        "databases": []
+      },
+      "errors": []
+    }
+  }
+]
